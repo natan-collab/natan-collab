@@ -30,7 +30,7 @@ One project followed forward, with the record written down before its decision.
 
 Next
 
-A public index of community opposition risk for U.S. data centers: the same measures, under the same published rules, for every project in a defined set, on fixed dates.
+A public index of community opposition risk and climate-change impact for U.S. data centers: the same measures, under the same published rules, for every project in a defined set, on fixed dates.
 
 Before this. Founded StakeWare, a stakeholder-management platform used by ConocoPhillips and Marathon Oil. Twenty-seven years on one question, since Shell's Camisea project in Peru: how commitments win, or lose, a community's consent.
 
