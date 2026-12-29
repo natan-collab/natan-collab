@@ -26,7 +26,7 @@ Running
 
 A study of 18 U.S. data-center sites, measured from the public record under rules fixed before any outcome was seen.
 
-One project followed forward, with the record written down before its decision.
+One project followed forward: an Arizona data center approved in December 2026 and now under appeal.
 
 Next
 
